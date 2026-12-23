@@ -1,7 +1,7 @@
 {
   "name": "cursor-cost-preview",
   "description": "See a prompt's estimated cost before you send it in Cursor's Composer/Chat, with an optional hard block above a dollar threshold you set. 100% local, zero network calls.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": { "name": "Gourav Diwan", "email": "gourav.diwan@gmail.com" },
   "homepage": "https://github.com/Gourav-Diwan/cursor-cost-preview",
   "repository": "https://github.com/Gourav-Diwan/cursor-cost-preview",
